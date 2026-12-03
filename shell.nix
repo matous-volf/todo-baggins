@@ -4,7 +4,7 @@ let
   };
   rust-overlay = fetchGit {
     url = "https://github.com/oxalica/rust-overlay";
-    rev = "404b7a5537f0adc6e5c558a1b94612e683dec504";
+    rev = "65e6dc6424233dc80372f78d01e284978058c139";
     ref = "master";
   };
   toolchain = pkgs.rust-bin.fromRustupToolchainFile ./toolchain.toml;
