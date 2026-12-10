@@ -5,10 +5,10 @@ RUN cargo install --locked \
     --git https://github.com/diesel-rs/diesel \
     --rev 4007d771b1e808839f771a693f6bae9f821f0e64 \
     diesel_cli \
-# renovate: version=v0.7.10
+# renovate: version=v0.7.11
  && cargo install --locked \
     --git https://github.com/DioxusLabs/dioxus \
-    --rev 57d6794ad60b949e5bd8aa282f6f8c3dc97a365e \
+    --rev 0527dab1d1a1da1a34a8eee08499d05ba737cd3b \
     dioxus-cli --features disable-telemetry
 
 COPY . /srv/app
